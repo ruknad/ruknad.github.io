@@ -945,6 +945,19 @@ a.cval:hover {
     background: var(--panel);
 }
 
+/* ---------- founder block (homepage) ---------- */
+@media (max-width: 640px) {
+    #founder .trow {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4px;
+    }
+
+    #founder .trole {
+        padding-bottom: 0;
+    }
+}
+
 .team-photo figcaption {
     margin-top: 14px;
     font-size: 13px;
