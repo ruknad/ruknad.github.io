@@ -260,6 +260,50 @@ body {
     text-shadow: 0 30px 90px rgba(0, 0, 0, 0.5);
 }
 
+/* h1 carries the full company name as real text; the visual composition
+   (kicker / wordmark / latin line / rule / tag) is unchanged. */
+.hero-name {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.hero-name .hn-pre {
+    order: 1;
+    font-size: clamp(13px, 1.1vw, 16px);
+    font-weight: 400;
+    line-height: 1.4;
+    letter-spacing: 0.02em;
+    color: rgba(247, 244, 238, 0.72);
+    text-shadow: none;
+    margin: 0 0 clamp(6px, 1vw, 14px);
+}
+
+.hero-name .hn-main {
+    order: 2;
+}
+
+.hero-name .hero-lat {
+    order: 3;
+    margin-top: clamp(28px, 3.2vw, 44px);
+    letter-spacing: 0.3em;
+    text-shadow: none;
+}
+
+.hero-name .hero-rule {
+    order: 4;
+}
+
+.hero-name .hn-post {
+    order: 5;
+    font-size: clamp(13px, 1.1vw, 16px);
+    line-height: 1.4;
+    letter-spacing: 0.3em;
+    color: rgba(247, 244, 238, 0.72);
+    text-shadow: none;
+    margin: 0;
+}
+
 .hero-rule {
     display: block;
     width: clamp(80px, 9vw, 116px);
