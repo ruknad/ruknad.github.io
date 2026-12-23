@@ -1051,7 +1051,7 @@ a.cval:hover {
 
 .faq-a {
     flex: 0 0 auto;
-    width: min(46%, 460px);
+    width: min(50%, 520px);
     margin: 0;
     font-size: 14.5px;
     line-height: 1.8;
